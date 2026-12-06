@@ -8,7 +8,7 @@ const JOIN_US_PAGE_ID = "join-us";
 
 const hgta = {
   name: "HackGwinnett Team Applications 2027", // HGTA
-  closed: true,
+  closed: false,
   form: "/go/hgta27form",
   document: "/go/hgta27app",
   timeline: [
