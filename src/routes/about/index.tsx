@@ -1,9 +1,11 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { pages } from "cms/pages";
 import { md } from "#/lib/markdown";
 import { ContactForm } from "./-contact";
 import { NewsletterCTA } from "#/components/elements/ctas/NewsletterCTA.tsx";
 import { brand } from "#/lib/meta/brand";
+import { Alert, AlertAction, AlertDescription, AlertTitle } from "#/components/ui/alert";
+import { Button } from "#/components/ui/button";
 
 const ABOUT_POST_ID = "about-us";
 const fallback = brand.description;
@@ -34,6 +36,16 @@ function RouteComponent() {
 
       <div className="p-4 mx-auto max-w-7xl">
         <div className="my-8" />
+        <Alert>
+          <AlertTitle>Team applications are open!</AlertTitle>
+          <AlertDescription>
+            Join the HackGwinnett team and help us make a positive impact in our community.
+          </AlertDescription>
+          <AlertAction>
+            <Button render={<Link to="/about/join-us" />}>Apply Now</Button>
+          </AlertAction>
+        </Alert>
+        <div className="my-4 border" />
         <div className="flex flex-col lg:flex-row justify-between gap-8">
           {content ? (
             <div

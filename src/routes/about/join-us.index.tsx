@@ -8,7 +8,7 @@ const JOIN_US_PAGE_ID = "join-us";
 
 const hgta = {
   name: "HackGwinnett Team Applications 2027", // HGTA
-  closed: false,
+  closed: true,
   form: "/go/hgta27form",
   document: "/go/hgta27app",
   timeline: [
@@ -57,7 +57,7 @@ function RouteComponent() {
             <h2 className="text-2xl font-semibold">{hgta.name}</h2>
             <p className="text-muted-foreground">
               {hgta.closed
-                ? "Applications are currently closed. Sign up below to be notified when they open."
+                ? "Applications are currently closed. Contact us if you believe this is a mistake."
                 : "Applications are open! Read the information below before you start."}
             </p>
           </div>

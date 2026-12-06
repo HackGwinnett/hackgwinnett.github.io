@@ -30,6 +30,6 @@ Last_First_DocumentDescription_HGTA27_D.pdf
 
 e.g., `Lovelace_Ada-Lee_Resume_HGTA27_D.pdf`
 
-Contact us at [hackgwinnett@gmail.com](mailto:hackgwinnett@gmail.com) or DM us on [Instagram (@hackgwinnett)](/go/instagram) if you have any questions. You must submit your application to the form on time for us to consider your application.
+Contact us at [hackgwinnett@gmail.com](mailto:hackgwinnett@gmail.com) or DM us on [Instagram (@hackgwinnett)](/go/instagram) if you have any questions. You must submit your application to the form by **16 JANUARY 2027** for us to consider your application.
 
 Thank you for your interest in becoming part of HackGwinnett’s leadership.
