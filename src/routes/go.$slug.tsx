@@ -17,7 +17,7 @@ const redirects: Record<string, string> = {
 
   // general redirects
   home: "/",
-  hgta: "/about/join-us#timeline",
+  hgta: "/about/join-us",
   hgta27form:
     "https://docs.google.com/forms/d/e/1FAIpQLSfQTV_eAauUI3BsBDOWlP-WkRBrRfeFpSn4esEbNZqPh-OXpg/viewform",
   hgta27app:
