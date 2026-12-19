@@ -38,7 +38,7 @@ function getExcerpt(post: (typeof posts)[number]) {
       .replace(/```[\s\S]*?```/g, "")
       .replace(/`([^`]+)`/g, "$1")
       .replace(/!\[[^\]]*]\([^)]+\)/g, "")
-      .replace(/\[[^\]]+]\([^)]+\)/g, "$1")
+      .replace(/\[([^\]]+)]\([^)]+\)/g, "$1")
       .replace(/^#{1,6}\s+/gm, "")
       .replace(/[*_>~-]/g, "")
       .replace(/\n+/g, " ")
