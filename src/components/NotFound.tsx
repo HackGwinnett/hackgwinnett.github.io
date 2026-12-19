@@ -95,7 +95,7 @@ export function NotFound(
     if (e?.shiftKey) setSecretCount(0);
 
     localStorage.setItem("eda-hgm-secret-achieved", Date.now().toString());
-    throw navigate({ href: "https://old.ethen.app/nfheat/gallery" });
+    throw navigate({ href: "https://www.ethen.app/randomheat" });
   };
 
   const refocus = () => {
